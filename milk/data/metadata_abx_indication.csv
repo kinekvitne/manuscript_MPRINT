@@ -1,0 +1,44 @@
+PID,exp_name,q1_indication,broad_indication_abx
+3,(SDD) CEPHALEXIN,Labial Cyst,Urogenital infection
+6,(SDD) CEPHALEXIN,Finger Infection,Soft tissue infection
+5,(SDD) DOXYCYCLINE,Wife's hysterectomy bacterial exposure,Other
+8,(SDD) AMOXICILLIN,Root canal infection,Other
+10,(SDD) CEPHALEXIN,Toe Infection,Soft tissue infection
+16,(SDD) AUGMENTIN,Sinus Infection,Respiratory infection
+12,(SDD) AMOXICILLIN,Bronchitis,Respiratory infection
+18,(SDD) AZITHROMYCIN,Bronchitis,Respiratory infection
+24,(SDD) AMOXICILLIN,Bronchitis,Respiratory infection
+26,(SDD) AMOXICILLIN,Strep Throat,Respiratory infection
+32,(SDD) CEPHALEXIN,C-Section infection,Other
+30,(SDD) CEPHALEXIN,UTI,Urogenital infection
+36,(SDD) AMOXICILLIN,Vaginal Infection,Urogenital infection
+34,(SDD) MACROBID,Vaginal Infection,Urogenital infection
+38,(SDD) AZITHROMYCIN,Sinus Infection,Respiratory infection
+40,(SDD) AMOXICILLIN,Dental Surgery,Other
+48,(SDD) CEPHALEXIN,Urinary Tract Infection,Urogenital infection
+54,(SDD) AMOXICILLIN,Respiratory Infection,Respiratory infection
+56,(SDD) BACTRIM,Mastitis,Mastitis
+58,(SDD) AMOXICILLIN,Sinus Infection,Respiratory infection
+61,(SDD) MACROBID,UTI,Urogenital infection
+65,(SDD) AMOXICILLIN,Sinus Infection,Respiratory infection
+69,(SDD) AMOXICILLIN,Respiratory Infection,Respiratory infection
+73,(SDD) AMOXICILLIN,Ear Infection,Ear Infection
+71,(SDD) CLINDAMYCIN,Hidradenitis Suppurativa,Other
+75,(SDD) CEPHALEXIN,Mastitis,Mastitis
+77,(SDD) AMOXICILLIN,Strep Throat,Respiratory infection
+1,(SDD) AMOXICILLIN,"Ear Infection, combo pill",Ear Infection
+14,(SDD) CEPHALEXIN,UTI,Urogenital infection
+20,(SDD) AUGMENTIN,Sinus Infection,Respiratory infection
+22,(SDD) CEPHALEXIN,Sinus infection,Respiratory infection
+28,(SDD) AMOXICILLIN,Surgery,Other
+42,(SDD) AMOXICILLIN,Ear Infection,Ear Infection
+44,(SDD) AMOXICILLIN,Strep Throat,Respiratory infection
+50,(SDD) AMOXICILLIN,Sinus Infection,Respiratory infection
+52,(SDD) AZITHROMYCIN,Pneumonia,Respiratory infection
+47,(SDD) AUGMENTIN,Sinus Infection,Respiratory infection
+63,(SDD) PENICILLIN NOS,Strep Throat,Respiratory infection
+67,(SDD) MACROBID,Urinary Tract Infection,Urogenital infection
+23,(SDD) Metronidazole,Urogenital infection,Urogenital infection
+46,(SDD) AMOXICILLIN,Root canal infection,Root canal infection
+79,(SDD) PENICILLIN VK,Respiratory infection,Respiratory infection
+80,(SDD) AMOXICILLIN,Respiratory infection,Respiratory infection

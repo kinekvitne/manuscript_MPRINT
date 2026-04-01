@@ -1,0 +1,145 @@
+﻿sampleid_milk,pid,antibiotic,group,date_milk_collection,abx_concentration
+22HM6419,1,Amoxicillin,Baseline,3/6/22,<LLoQ
+22HM6563,1,Amoxicillin,ABX Exposed,8/9/22,101
+22HM6564,1,Amoxicillin,ABX Exposed,12/9/22,62.5
+22HM6565,1,Amoxicillin,ABX Exposed,16/9/22,15
+22HM6418,3,Cephalexin,Baseline,2/6/22,<LLoQ
+22HM6422,3,Cephalexin,ABX Exposed,4/6/22,956
+22HM6423,3,Cephalexin,ABX Exposed,7/6/22,801
+22HM6424,3,Cephalexin,ABX Exposed,10/6/22,691
+22HM6420,5,Doxycycline,Baseline,6/6/22,<LLoQ
+22HM6447,5,Doxycycline,ABX Exposed,3/8/22,407
+22HM6448,5,Doxycycline,ABX Exposed,6/8/22,731
+22HM6449,5,Doxycycline,ABX Exposed,9/8/22,815
+22HM6431,6,Cephalexin,Baseline,22/6/22,<LLoQ
+22HM6437,6,Cephalexin,ABX Exposed,19/7/22,2130
+22HM6438,6,Cephalexin,ABX Exposed,21/7/22,2380
+22HM6439,6,Cephalexin,ABX Exposed,23/7/22,2160
+22HM6434,8,Amoxicillin,Baseline,27/6/22,<LLoQ
+22HM6617,8,Amoxicillin,ABX Exposed,24/9/22,209
+22HM6618,8,Amoxicillin,ABX Exposed,27/9/22,121
+22HM6619,8,Amoxicillin,ABX Exposed,30/9/22,1.6
+22HM6688,10,Cephalexin,Baseline,27/10/22,<LLoQ
+22HM6698,10,Cephalexin,ABX Exposed,28/10/22,406
+22HM6699,10,Cephalexin,ABX Exposed,30/10/22,933
+22HM6700,10,Cephalexin,ABX Exposed,3/11/22,543
+22HM6741,12,Amoxicillin,Baseline,14/12/22,<LLoQ
+23HM6915,12,Amoxicillin,ABX Exposed,25/3/23,133
+23HM6917,12,Amoxicillin,ABX Exposed,3/4/23,4.8
+22HM6875,14,Cephalexin,Baseline,19/1/23,<LLoQ
+23HM6910,14,Cephalexin,ABX Exposed,28/3/23,522
+23HM6911,14,Cephalexin,ABX Exposed,30/3/23,611
+22HM6754,16,Augmentin,Baseline,10/1/23,<LLoQ
+23HM6912,16,Augmentin,ABX Exposed,31/3/23,138
+23HM6913,16,Augmentin,ABX Exposed,3/4/23,166
+22HM6628,18,Azithromycin,Baseline,7/10/22,<LLoQ
+23HM7145,18,Azithromycin,ABX Exposed,13/4/23,511
+23HM7146,18,Azithromycin,ABX Exposed,15/4/23,525
+22HM6884,20,Augmentin,Baseline,1/2/23,<LLoQ
+23HM7250,20,Augmentin,ABX Exposed,18/5/23,80.7
+23HM7251,20,Augmentin,ABX Exposed,21/5/23,99.7
+22HM6719,22,Cephalexin,Baseline,14/11/22,<LLoQ
+23HM7253,22,Cephalexin,ABX Exposed,18/5/23,<LLoQ
+23HM7254,22,Cephalexin,ABX Exposed,21/5/23,<LLoQ
+23HM7255,22,Cephalexin,ABX Exposed,23/5/23,<LLoQ
+22HM6554,24,Amoxicillin,Baseline,1/9/22,<LLoQ
+23HM7261,24,Amoxicillin,ABX Exposed,24/5/23,213
+23HM7262,24,Amoxicillin,ABX Exposed,26/5/23,116
+23HM7263,24,Amoxicillin,ABX Exposed,30/5/23,30.6
+23HM7448,26,Amoxicillin,ABX Exposed,30/5/22,<LLoQ
+23HM6901,26,Amoxicillin,Baseline,9/3/23,<LLoQ
+23HM7449,26,Amoxicillin,ABX Exposed,2/6/23,47.9
+23HM7450,26,Amoxicillin,ABX Exposed,7/6/23,55.8
+22HM6612,28,Amoxicillin,Baseline,22/9/22,<LLoQ
+23HM7456,28,Amoxicillin,ABX Exposed,18/6/23,140
+23HM7457,28,Amoxicillin,ABX Exposed,19/6/23,155
+23HM7458,28,Amoxicillin,ABX Exposed,20/6/23,193
+23HM6896,30,Cephalexin,Baseline,6/3/23,<LLoQ
+23HM7593,30,Cephalexin,ABX Exposed,16/8/23,1070
+23HM7594,30,Cephalexin,ABX Exposed,18/8/23,1420
+23HM7595,30,Cephalexin,ABX Exposed,20/8/23,519
+23HM7566,32,Cephalexin,Baseline,26/7/23,<LLoQ
+23HM7583,32,Cephalexin,ABX Exposed,9/8/23,483
+23HM7584,32,Cephalexin,ABX Exposed,11/8/23,529
+23HM7148,34,Nitrofurantonin,Baseline,19/4/23,<LLoQ
+23HM7611,34,Nitrofurantonin,ABX Exposed,24/8/23,117
+23HM7612,34,Nitrofurantonin,ABX Exposed,26/8/23,135
+23HM7613,34,Nitrofurantonin,ABX Exposed,29/8/23,1870
+23HM7605,36,Augmentin,ABX Exposed,26/8/13,146
+23HM6930,36,Augmentin,Baseline,12/4/23,<LLoQ
+23HM7603,36,Augmentin,ABX Exposed,19/8/23,45.2
+23HM7604,36,Augmentin,ABX Exposed,21/8/23,35.8
+23HM6893,38,Azithromycin,Baseline,1/3/23,<LLoQ
+23HM7739,38,Azithromycin,ABX Exposed,2/10/23,2360
+23HM7740,38,Azithromycin,ABX Exposed,4/10/23,1770
+23HM7746,40,Amoxicillin,Baseline,18/10/23,<LLoQ
+23HM7752,40,Amoxicillin,ABX Exposed,20/10/23,148
+23HM7753,40,Amoxicillin,ABX Exposed,21/10/23,263
+23HM7754,40,Amoxicillin,ABX Exposed,23/10/23,210
+23HM7151,42,Amoxicillin,Baseline,2/5/23,<LLoQ
+23HM7766,42,Amoxicillin,ABX Exposed,17/11/23,292
+23HM7767,42,Amoxicillin,ABX Exposed,20/11/23,247
+23HM7768,42,Amoxicillin,ABX Exposed,22/11/23,255
+22HM6733,44,Amoxicillin,Baseline,7/12/22,<LLoQ
+23HM7781,44,Amoxicillin,ABX Exposed,30/11/23,162
+23HM7782,44,Amoxicillin,ABX Exposed,3/12/23,196
+23HM7783,44,Amoxicillin,ABX Exposed,7/12/23,108
+23HM7774,46,Amoxicillin,Baseline,5/12/23,<LLoQ
+23HM7775,46,Amoxicillin,ABX Exposed,7/12/23,272
+23HM7776,46,Amoxicillin,ABX Exposed,10/12/23,226
+23HM7614,47,Augmentin,Baseline,7/9/23,<LLoQ
+24HM8204,47,Augmentin,ABX Exposed,12/3/24,20
+24HM8205,47,Augmentin,ABX Exposed,14/3/24,119
+24HM8206,47,Augmentin,ABX Exposed,16/3/24,140
+23HM7763,48,Keflex,Baseline,16/11/23,<LLoQ
+23HM7799,48,Keflex,ABX Exposed,22/12/23,<LLoQ
+23HM7800,48,Keflex,ABX Exposed,25/12/23,<LLoQ
+23HM7745,50,Amoxicillin,Baseline,18/10/23,<LLoQ
+23HM7893,50,Amoxicillin,ABX Exposed,5/1/24,212
+23HM7894,50,Amoxicillin,ABX Exposed,11/1/24,26.7
+23HM7585,52,Azithromycin,Baseline,15/8/23,<LLoQ
+23HM7910,52,Azithromycin,ABX Exposed,24/1/24,2170
+24HM7971,52,Azithromycin,ABX Exposed,27/1/24,2300
+23HM7170,54,Amoxicillin,Baseline,16/5/23,<LLoQ
+24HM7992,54,Amoxicillin,ABX Exposed,10/2/24,294
+24HM7993,54,Amoxicillin,ABX Exposed,12/2/24,275
+24HM7994,54,Amoxicillin,ABX Exposed,15/2/24,76.1
+23HM7587,56,Bactrim,Baseline,18/8/23,<LLoQ
+24HM8166,56,Bactrim,ABX Exposed,16/2/24,1090
+24HM8167,56,Bactrim,ABX Exposed,18/2/24,1810
+24HM8168,56,Bactrim,ABX Exposed,20/2/24,2260
+23HM7889,58,Augmentin,Baseline,8/1/24,<LLoQ
+24HM8172,58,Augmentin,ABX Exposed,22/2/24,245
+24HM8173,58,Augmentin,ABX Exposed,25/2/24,223
+24HM8181,61,Macrobid,Baseline,4/3/24,<LLoQ
+24HM8207,61,Macrobid,ABX Exposed,12/3/24,<LLoQ
+24HM8208,61,Macrobid,ABX Exposed,15/3/24,<LLoQ
+24HM8220,63,Penicillin,Baseline,31/3/24,<LLoQ
+24HM8243,63,Penicillin,ABX Exposed,6/4/24,<LLoQ
+24HM8244,63,Penicillin,ABX Exposed,9/4/24,<LLoQ
+24HM8245,63,Penicillin,ABX Exposed,13/4/24,<LLoQ
+23HM7898,65,Amoxicillin,Baseline,18/1/24,<LLoQ
+24HM8246,65,Amoxicillin,ABX Exposed,12/4/24,160
+24HM8253,65,Amoxicillin,ABX Exposed,17/4/24,137
+24HM8258,65,Amoxicillin,ABX Exposed,20/4/24,101
+23HM7744,67,Macrobid,Baseline,16/10/23,<LLoQ
+24HM8296,67,Macrobid,ABX Exposed,30/4/24,481
+24HM8297,67,Macrobid,ABX Exposed,2/5/24,2840
+24HM7985,69,Amoxicillin,Baseline,14/2/24,<LLoQ
+24HM8303,69,Amoxicillin,ABX Exposed,3/5/24,219
+24HM8304,69,Amoxicillin,ABX Exposed,5/5/24,19.2
+24HM8305,69,Amoxicillin,ABX Exposed,8/5/24,144
+24HM8211,71,Clindamycin,Baseline,21/3/24,<LLoQ
+24HM8315,71,Clindamycin,ABX Exposed,4/5/24,139
+24HM8316,71,Clindamycin,ABX Exposed,10/5/24,158
+24HM8224,73,Amoxicillin,Baseline,1/4/24,<LLoQ
+24HM8313,73,Amoxicillin,ABX Exposed,9/5/24,84.5
+24HM8314,73,Amoxicillin,ABX Exposed,13/5/24,39.6
+24HM8267,75,Keflex,Baseline,24/4/24,<LLoQ
+24HM8339,75,Keflex,ABX Exposed,24/5/24,1570
+24HM8340,75,Keflex,ABX Exposed,28/5/24,<LLoQ
+24HM8341,75,Keflex,ABX Exposed,3/6/24,<LLoQ
+24HM8198,77,Amoxicillin,Baseline,14/3/24,<LLoQ
+24HM8349,77,Amoxicillin,ABX Exposed,4/6/24,176
+24HM8350,77,Amoxicillin,ABX Exposed,7/6/24,154
+24HM8351,77,Amoxicillin,ABX Exposed,10/6/24,157

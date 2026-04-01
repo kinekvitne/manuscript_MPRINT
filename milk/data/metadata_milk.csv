@@ -1,0 +1,293 @@
+antibiotic,biospecimen_id_milk,bmi,child_age,date_milk_collection,collection_time,group,household_income,matched_pid,maternal_age,pid,sample_timepoint,sampleid_milk,timeframe,woman_education
+None,22HM6415,19.69,4.3,22-May-22,21:00:00,Baseline,"$60,000 or more",NA,31.9,2,Baseline,22HM6415-M3,1,College or University Graduate
+None,22HM6416,25.75,2.56,26-May-22,11:00:00,Baseline,"$60,000 or more",NA,39.34,4,Baseline,22HM6416-M3,1,College or University Graduate
+None,22HM6418,23.91,2.76,2-Jun-22,11:30:00,Baseline,"$60,000 or more",NA,36.21,3,Baseline,22HM6418-M3,1,College or University Graduate
+None,22HM6419,40.77,4.76,3-Jun-22,9:45:00,Baseline,"$50,000 - $59,999",NA,28.53,1,Baseline,22HM6419-M3,1,Some College (or Specialization)
+None,22HM6419,40.77,4.76,3-Jun-22,9:45:00,Baseline,"$50,000 - $59,999",NA,28.53,1,Baseline,22HM6419-M6,1,Some College (or Specialization)
+None,22HM6420,26.47,4.53,6-Jun-22,15:30:00,Baseline,"$60,000 or more",NA,37.5,5,Baseline,22HM6420-M3,1,Post-College Graduate
+Cephalexin,22HM6422,23.91,2.83,4-Jun-22,NA,ABX Exposed,"$60,000 or more",4,36.21,3,ABX,22HM6422-M2,2,College or University Graduate
+Cephalexin,22HM6423,23.91,2.93,7-Jun-22,NA,ABX Exposed,"$60,000 or more",4,36.22,3,ABX,22HM6423-M2,2,College or University Graduate
+Cephalexin,22HM6424,23.91,3.03,10-Jun-22,12:30:00,ABX Exposed,"$60,000 or more",4,36.23,3,ABX,22HM6424-M2,2,College or University Graduate
+None,22HM6427,25.75,2.96,8-Jun-22,NA,"BF, No ABX","$60,000 or more",3,39.38,4,No ABX,22HM6427-M2,2,College or University Graduate
+None,22HM6428,25.75,3.13,13-Jun-22,NA,"BF, No ABX","$60,000 or more",3,39.39,4,No ABX,22HM6428-M2,2,College or University Graduate
+None,22HM6429,25.75,3.23,16-Jun-22,NA,"BF, No ABX","$60,000 or more",3,39.4,4,No ABX,22HM6429-M2,2,College or University Graduate
+None,22HM6430,30.55,3.86,22-Jun-22,13:30:00,Baseline,"$60,000 or more",NA,25.62,7,Baseline,22HM6430-M4,1,Post-College Graduate
+None,22HM6431,19.49,3.56,22-Jun-22,9:35:00,Baseline,"$60,000 or more",NA,36.63,6,Baseline,22HM6431-M3,1,College or University Graduate
+None,22HM6434,33.29,2.76,27-Jun-22,12:30:00,Baseline,"$10,000 - $49,999",NA,32.14,8,Baseline,22HM6434-M6,1,Some College (or Specialization)
+Cephalexin,22HM6437,19.49,4.46,19-Jul-22,15:00:00,ABX Exposed,"$60,000 or more",7,36.7,6,ABX,22HM6437-M2,2,College or University Graduate
+Cephalexin,22HM6438,19.49,4.53,21-Jul-22,9:30:00,ABX Exposed,"$60,000 or more",7,36.71,6,ABX,22HM6438-M2,2,College or University Graduate
+Cephalexin,22HM6439,19.49,4.6,23-Jul-22,10:00:00,ABX Exposed,"$60,000 or more",7,36.71,6,ABX,22HM6439-M2,2,College or University Graduate
+None,22HM6440,30.55,4.8,20-Jul-22,NA,"BF, No ABX","$60,000 or more",6,25.7,7,No ABX,22HM6440-M2,2,Post-College Graduate
+None,22HM6441,30.55,4.86,22-Jul-22,NA,"BF, No ABX","$60,000 or more",6,25.7,7,No ABX,22HM6441-M2,2,Post-College Graduate
+None,22HM6442,30.55,4.93,24-Jul-22,NA,"BF, No ABX","$60,000 or more",6,25.71,7,No ABX,22HM6442-M2,2,Post-College Graduate
+Doxycycline,22HM6447,26.47,6.43,3-Aug-22,NA,ABX Exposed,"$60,000 or more",1,37.66,5,ABX 1,22HM6447-M3,2,Post-College Graduate
+Doxycycline,22HM6448,26.47,6.53,6-Aug-22,NA,ABX Exposed,"$60,000 or more",1,37.67,5,ABX 4,22HM6448-M2,2,Post-College Graduate
+Doxycycline,22HM6449,26.47,6.63,9-Aug-22,NA,ABX Exposed,"$60,000 or more",1,37.68,5,ABX 7,22HM6449-M2,2,Post-College Graduate
+None,22HM6539,20.07,1.9,15-Aug-22,13:30:00,Baseline,"Greater than $150,000",NA,35.21,19,Baseline,22HM6539-M4,1,Post-College Graduate
+None,22HM6551,34.72,2.8,31-Aug-22,13:00:00,Baseline,"$60,000 or more",NA,31.07,79,Baseline,22HM6551-M2,1,College or University Graduate
+None,22HM6554,28.88,1.13,1-Sep-22,15:30:00,Baseline,"$50,000 - $74,999",NA,37,24,Baseline,22HM6554-M3,1,College or University Graduate
+None,22HM6555,42.05,7.5,25-Aug-22,NA,"BF, No ABX","$50,000 - $59,999",5,28.76,1,No ABX,22HM6555-M2,2,Some College (or Specialization)
+None,22HM6556,42.05,7.63,29-Aug-22,NA,"BF, No ABX","$50,000 - $59,999",5,28.77,1,No ABX,22HM6556-M2,2,Some College (or Specialization)
+None,22HM6557,42.05,7.7,1-Sep-22,NA,"BF, No ABX","$50,000 - $59,999",5,28.78,1,No ABX,22HM6557-M2,2,Some College (or Specialization)
+Amoxicillin,22HM6563,42.05,7.93,8-Sep-22,NA,ABX Exposed,"$50,000 - $59,999",2,28.8,1,ABX,22HM6563-M2,3,Some College (or Specialization)
+Amoxicillin,22HM6564,42.05,8.06,12-Sep-22,NA,ABX Exposed,"$50,000 - $59,999",2,28.81,1,ABX,22HM6564-M2,3,Some College (or Specialization)
+Amoxicillin,22HM6565,42.05,8.2,16-Sep-22,10:05:00,ABX Exposed,"$50,000 - $59,999",2,28.82,1,ABX,22HM6565-M2,3,Some College (or Specialization)
+None,22HM6566,19.69,7.86,9-Sep-22,NA,"BF, No ABX","$60,000 or more",1,32.2,2,No ABX,22HM6566-M2,2,College or University Graduate
+None,22HM6567,19.69,8.03,14-Sep-22,NA,"BF, No ABX","$60,000 or more",1,32.21,2,No ABX,22HM6567-M4,2,College or University Graduate
+None,22HM6568,19.69,8.2,19-Sep-22,10:30:00,"BF, No ABX","$60,000 or more",1,32.23,2,No ABX,22HM6568-M2,2,College or University Graduate
+None,22HM6612,24.89,1.6,22-Sep-22,14:30:00,Baseline,"$60,000 or more",NA,33.14,28,Baseline,22HM6612-M3,1,College or University Graduate
+None,22HM6614,24.96,2.16,27-Sep-22,7:00:00,Baseline,"$60,000 or more",NA,26.03,29,Baseline,22HM6614-M3,1,College or University Graduate
+Amoxicillin,22HM6617,31.83,5.66,24-Sep-22,NA,ABX Exposed,"$10,000 - $49,999",9,32.38,8,ABX,22HM6617-M3,2,Some College (or Specialization)
+Amoxicillin,22HM6618,31.83,5.76,27-Sep-22,NA,ABX Exposed,"$10,000 - $49,999",9,32.39,8,ABX,22HM6618-M2,2,Some College (or Specialization)
+Amoxicillin,22HM6619,31.83,5.86,30-Sep-22,11:05:00,ABX Exposed,"$10,000 - $49,999",9,32.4,8,ABX,22HM6619-M2,2,Some College (or Specialization)
+None,22HM6622,35,2.2,30-Sep-22,10:00:00,Baseline,"$60,000 or more",NA,33.89,25,Baseline,22HM6622-M3,1,Post-College Graduate
+None,22HM6623,21.63,2.7,3-Oct-22,13:00:00,Baseline,"$60,000 or more",NA,35.27,11,Baseline,22HM6623-M3,1,College or University Graduate
+None,22HM6628,25.02,3.73,7-Oct-22,8:16:00,Baseline,"$100,000 - $150,000",NA,31.7,18,Baseline,22HM6628-M3,1,Some College (or Specialization)
+None,22HM6633,31.75,6.13,10-Oct-22,13:30:00,Baseline,"$60,000 or more",NA,34.03,9,Baseline,22HM6633-M3,1,Post-College Graduate
+None,22HM6680,31.75,6.46,20-Oct-22,NA,"BF, No ABX","$60,000 or more",8,34.06,9,No ABX,22HM6680-M2,2,Post-College Graduate
+None,22HM6681,31.75,6.53,22-Oct-22,NA,"BF, No ABX","$60,000 or more",8,34.06,9,No ABX,22HM6681-M2,2,Post-College Graduate
+None,22HM6682,31.75,6.63,25-Oct-22,NA,"BF, No ABX","$60,000 or more",8,34.07,9,No ABX,22HM6682-M3,2,Post-College Graduate
+None,22HM6688,23.24,3.2,27-Oct-22,18:10:00,Baseline,"$60,000 or more",NA,23.08,10,Baseline,22HM6688-M3,1,Some College (or Specialization)
+Cephalexin,22HM6698,23.24,3.23,28-Oct-22,17:14:00,ABX Exposed,"$60,000 or more",11,23.08,10,ABX,22HM6698-M3,2,Some College (or Specialization)
+Cephalexin,22HM6699,23.24,3.3,30-Oct-22,19:40:00,ABX Exposed,"$60,000 or more",11,23.09,10,ABX,22HM6699-M2,2,Some College (or Specialization)
+Cephalexin,22HM6700,23.24,3.4,3-Nov-22,9:20:00,ABX Exposed,"$60,000 or more",11,23.09,10,ABX,22HM6700-M2,2,Some College (or Specialization)
+None,22HM6704,20.8,3.73,4-Nov-22,NA,"BF, No ABX","$60,000 or more",10,35.35,11,No ABX,22HM6704-M3,2,College or University Graduate
+None,22HM6705,20.8,3.8,6-Nov-22,NA,"BF, No ABX","$60,000 or more",10,35.36,11,No ABX,22HM6705-M2,2,College or University Graduate
+None,22HM6706,20.8,3.86,8-Nov-22,NA,"BF, No ABX","$60,000 or more",10,35.36,11,No ABX,22HM6706-M2,2,College or University Graduate
+None,22HM6716,21.03,3.46,4-Nov-22,13:00:00,Baseline,"Greater than $150,000",NA,35.41,17,Baseline,22HM6716-M4,1,Post-College Graduate
+None,22HM6718,27.29,2.63,10-Nov-22,13:05:00,Baseline,"$60,000 or more",NA,34.46,39,Baseline,22HM6718-M3,1,College or University Graduate
+None,22HM6719,23.41,3.13,14-Nov-22,8:00:00,Baseline,"Greater than $150,000",NA,32.18,22,Baseline,22HM6719-M3,1,Post-College Graduate
+None,22HM6728,30.78,4.03,28-Nov-22,8:00:00,Baseline,"$60,000 or more",NA,27.32,23,Baseline,22HM6728-M3,1,College or University Graduate
+None,22HM6733,31.75,0.66,7-Dec-22,8:30:00,Baseline,"$60,000 or more",NA,34.88,44,Baseline,22HM6733-M3,1,Post-College Graduate
+None,22HM6741,29.12,2.76,14-Dec-22,12:57:00,Baseline,"$10,000 - $49,999",NA,22.94,12,Baseline,22HM6741-M4,1,High School Graduate (includes Trade School)
+None,22HM6744,24.96,1.76,15-Dec-22,14:30:00,Baseline,"Greater than $150,000",NA,32.79,15,Baseline,22HM6744-M3,1,College or University Graduate
+None,22HM6754,33.47,5.66,10-Jan-23,10:15:00,Baseline,"Greater than $150,000",NA,38.61,16,Baseline,22HM6754-M2,1,Post-College Graduate
+None,22HM6873,26.36,1.96,18-Jan-23,12:27:00,Baseline,"$60,000 or more",NA,36.02,43,Baseline,22HM6873-M2,1,Post-College Graduate
+None,22HM6875,24.59,2.7,19-Jan-23,10:35:00,Baseline,"Greater than $150,000",NA,34.35,14,Baseline,22HM6875-M2,1,Post-College Graduate
+None,22HM6876,20.25,3.83,19-Jan-23,16:27:00,Baseline,"$60,000 or more",NA,31.52,13,Baseline,22HM6876-M2,1,College or University Graduate
+None,22HM6884,40.72,1.36,1-Feb-23,10:20:00,Baseline,"$100,000 - $150,000",NA,38.83,20,Baseline,22HM6884-M2,1,College or University Graduate
+None,23HM6893,22.71,5.93,1-Mar-23,13:37:00,Baseline,"$60,000 or more",NA,31.95,38,Baseline,23HM6893-M2,1,College or University Graduate
+None,23HM6895,23.63,1.9,8-Mar-23,11:30:00,Baseline,"$60,000 or more",NA,28.88,35,Baseline,23HM6895-M2,1,Post-College Graduate
+None,23HM6896,21.29,3.13,6-Mar-23,9:10:00,Baseline,"$60,000 or more",NA,30.54,30,Baseline,23HM6896-M2,1,Post-College Graduate
+None,23HM6901,30.23,4.3,9-Mar-23,11:00:00,Baseline,"Greater than $150,000",NA,37.9,26,Baseline,23HM6901-M2,1,College or University Graduate
+None,23HM6905,27.83,3.1,28-Mar-23,14:00:00,Baseline,"$50,000 - $74,999",NA,28.25,21,Baseline,23HM6905-M4,1,Post-College Graduate
+Cephalexin,23HM6910,23.65,5,28-Mar-23,9:25:00,ABX Exposed,"Greater than $150,000",15,34.54,14,ABX,23HM6910-M2,3,Post-College Graduate
+Cephalexin,23HM6911,23.65,5.06,30-Mar-23,8:50:00,ABX Exposed,"Greater than $150,000",15,34.55,14,ABX,23HM6911-M2,3,Post-College Graduate
+Amoxicillin_clavulanate,23HM6912,34.44,8.36,31-Mar-23,7:30:00,ABX Exposed,"Greater than $150,000",17,38.84,16,ABX,23HM6912-M2,2,Post-College Graduate
+Amoxicillin_clavulanate,23HM6913,34.44,8.43,3-Apr-23,12:30:00,ABX Exposed,"Greater than $150,000",17,38.84,16,ABX,23HM6913-M2,2,Post-College Graduate
+None,23HM6914,37.12,5.36,3-Apr-23,15:55:00,Baseline,"$50,000 - $74,999",NA,33.63,27,Baseline,23HM6914-M2,1,College or University Graduate
+Amoxicillin,23HM6915,26.38,6.13,25-Mar-23,16:07:00,ABX Exposed,"$25,000 - $49,999",13,23.22,12,ABX,23HM6915-M2,2,High School Graduate (includes Trade School)
+Amoxicillin,23HM6917,26.38,6.4,3-Apr-23,16:15:00,ABX Exposed,"$25,000 - $49,999",13,23.24,12,ABX,23HM6917-M2,2,High School Graduate (includes Trade School)
+None,23HM6919,23.18,5.36,3-Apr-23,11:45:00,"BF, No ABX","Greater than $150,000",14,33.09,15,No ABX,23HM6919-M2,2,College or University Graduate
+None,23HM6920,23.18,5.46,6-Apr-23,11:15:00,"BF, No ABX","Greater than $150,000",14,33.1,15,No ABX,23HM6920-M2,2,College or University Graduate
+None,23HM6926,20.6,6.23,1-Apr-23,9:25:00,"BF, No ABX","Greater than $150,000",12,31.72,13,No ABX,23HM6926-M2,3,College or University Graduate
+None,23HM6927,20.6,6.36,5-Apr-23,8:45:00,"BF, No ABX","Greater than $150,000",12,31.73,13,No ABX,23HM6927-M2,3,College or University Graduate
+None,23HM6928,20.6,6.56,11-Apr-23,9:05:00,"BF, No ABX","Greater than $150,000",12,31.75,13,No ABX,23HM6928-M2,3,College or University Graduate
+None,23HM6930,21.95,3.6,12-Apr-23,17:00:00,Baseline,"$100,000 - $150,000",NA,27.08,36,Baseline,23HM6930-M4,1,Post-College Graduate
+None,23HM7143,21.03,8.5,5-Apr-23,7:00:00,"BF, No ABX","Greater than $150,000",16,35.83,17,No ABX,23HM7143-M2,2,Post-College Graduate
+None,23HM7144,21.03,8.53,6-Apr-23,21:40:00,"BF, No ABX","Greater than $150,000",16,35.84,17,No ABX,23HM7144-M2,2,Post-College Graduate
+Azithromycin,23HM7145,23.89,9.93,13-Apr-23,14:00:00,ABX Exposed,"$100,000 - $150,000",19,32.22,18,ABX,23HM7145-M2,2,College or University Graduate
+Azithromycin,23HM7146,23.89,10,15-Apr-23,6:00:00,ABX Exposed,"$100,000 - $150,000",19,32.22,18,ABX,23HM7146-M2,2,College or University Graduate
+None,23HM7148,26.02,3.43,19-Apr-23,11:48:00,Baseline,"$100,000 - $150,000",NA,32.93,34,Baseline,23HM7148-M3,1,Post-College Graduate
+None,23HM7151,21.73,5.73,2-May-23,13:01:00,Baseline,"Greater than $150,000",NA,35.55,42,Baseline,23HM7151-M3,1,Post-College Graduate
+None,23HM7152,17.98,10.3,27-Apr-23,14:00:00,"BF, No ABX","Greater than $150,000",18,35.91,19,No ABX,23HM7152-M2,2,Post-College Graduate
+None,23HM7153,17.98,10.46,2-May-23,10:05:00,"BF, No ABX","Greater than $150,000",18,35.93,19,No ABX,23HM7153-M2,2,Post-College Graduate
+None,23HM7165,23.96,5.2,15-May-23,12:45:00,Baseline,"Greater than $150,000",NA,35.3,31,Baseline,23HM7165-M2,1,College or University Graduate
+None,23HM7170,25.23,2.46,16-May-23,6:50:00,Baseline,"Greater than $150,000",NA,37.16,54,Baseline,23HM7170-M2,1,Post-College Graduate
+None,23HM7247,19.85,6,22-May-23,14:15:00,Baseline,"Greater than $150,000",NA,38.07,45,Baseline,23HM7247-M2,1,Post-College Graduate
+None,23HM7249,25.11,2.23,23-May-23,12:45:00,Baseline,"Greater than $150,000",NA,43.76,41,Baseline,23HM7249-M2,1,Post-College Graduate
+Amoxicillin_clavulanate,23HM7250,41.5,4.93,18-May-23,7:30:00,ABX Exposed,"$100,000 - $150,000",21,39.12,20,ABX,23HM7250-M2,3,College or University Graduate
+Amoxicillin_clavulanate,23HM7251,41.5,5.03,21-May-23,20:45:00,ABX Exposed,"$100,000 - $150,000",21,39.13,20,ABX,23HM7251-M3,3,College or University Graduate
+Cephalexin,23HM7253,21.6,9.26,18-May-23,8:45:00,ABX Exposed,"Greater than $150,000",23,32.69,22,ABX,23HM7253-M2,3,Post-College Graduate
+Cephalexin,23HM7254,21.6,9.36,21-May-23,13:00:00,ABX Exposed,"Greater than $150,000",23,32.7,22,ABX,23HM7254-M2,3,Post-College Graduate
+Cephalexin,23HM7255,21.6,9.43,23-May-23,14:00:00,ABX Exposed,"Greater than $150,000",23,32.7,22,ABX,23HM7255-M3,3,Post-College Graduate
+None,23HM7256,27.37,4.83,20-May-23,14:00:00,"BF, No ABX","$50,000 - $74,999",20,28.39,21,No ABX,23HM7256-M2,2,Post-College Graduate
+None,23HM7257,27.37,4.96,24-May-23,17:00:00,"BF, No ABX","$50,000 - $74,999",20,28.4,21,No ABX,23HM7257-M2,2,Post-College Graduate
+None,23HM7260,34.46,5.2,30-May-23,8:45:00,Baseline,"Greater than $150,000",NA,31.89,37,Baseline,23HM7260-M2,1,Post-College Graduate
+Amoxicillin,23HM7261,29.93,9.9,24-May-23,8:30:00,ABX Exposed,"$50,000 - $74,999",25,37.73,24,ABX,23HM7261-M2,2,Post-College Graduate
+Amoxicillin,23HM7262,29.93,9.96,26-May-23,9:30:00,ABX Exposed,"$50,000 - $74,999",25,37.73,24,ABX,23HM7262-M2,2,Post-College Graduate
+Amoxicillin,23HM7263,29.93,10.1,30-May-23,17:30:00,ABX Exposed,"$50,000 - $74,999",25,37.75,24,ABX,23HM7263-M2,2,Post-College Graduate
+None,23HM7441,30.28,10,27-May-23,22:00:00,"BF, No ABX","$75,000 - $99,999",22,27.82,23,No ABX,23HM7441-M2,3,College or University Graduate
+None,23HM7442,30.28,10.06,29-May-23,19:00:00,"BF, No ABX","$75,000 - $99,999",22,27.82,23,No ABX,23HM7442-M2,3,College or University Graduate
+None,23HM7443,30.28,10.13,31-May-23,18:00:00,"BF, No ABX","$75,000 - $99,999",22,27.83,23,No ABX,23HM7443-M2,3,College or University Graduate
+None,23HM7445,33.97,10.06,26-May-23,15:20:00,"BF, No ABX","$100,000 - $150,000",24,34.55,25,No ABX,23HM7445-M2,3,Post-College Graduate
+None,23HM7446,33.97,10.13,28-May-23,9:00:00,"BF, No ABX","$100,000 - $150,000",24,34.55,25,No ABX,23HM7446-M2,3,Post-College Graduate
+None,23HM7447,33.97,10.23,31-May-23,15:40:00,"BF, No ABX","$100,000 - $150,000",24,34.56,25,No ABX,23HM7447-M2,3,Post-College Graduate
+Amoxicillin,23HM7448,30.23,7,30-May-23,11:30:00,ABX Exposed,"Greater than $150,000",27,38.12,26,ABX,23HM7448-M2,2,College or University Graduate
+Amoxicillin,23HM7449,30.23,7.06,2-Jun-23,21:30:00,ABX Exposed,"Greater than $150,000",27,38.13,26,ABX,23HM7449-M2,2,College or University Graduate
+Amoxicillin,23HM7450,30.23,7.23,7-Jun-23,21:45:00,ABX Exposed,"Greater than $150,000",27,38.14,26,ABX,23HM7450-M2,2,College or University Graduate
+None,23HM7451,37.12,7.33,2-Jun-23,1:00:00,"BF, No ABX","$50,000 - $74,999",26,33.79,27,No ABX,23HM7451-M2,4,College or University Graduate
+None,23HM7452,37.12,7.46,6-Jun-23,1:00:00,"BF, No ABX","$50,000 - $74,999",26,33.8,27,No ABX,23HM7452-M2,4,College or University Graduate
+None,23HM7453,37.12,7.66,12-Jun-23,1:00:00,"BF, No ABX","$50,000 - $74,999",26,33.82,27,No ABX,23HM7453-M2,4,College or University Graduate
+Amoxicillin,23HM7456,24.89,10.46,18-Jun-23,21:00:00,ABX Exposed,"$100,000 - $150,000",29,33.88,28,ABX,23HM7456-M2,3,College or University Graduate
+Amoxicillin,23HM7457,24.89,10.5,19-Jun-23,22:00:00,ABX Exposed,"$100,000 - $150,000",29,33.88,28,ABX,23HM7457-M2,3,College or University Graduate
+Amoxicillin,23HM7458,24.89,10.53,20-Jun-23,23:00:00,ABX Exposed,"$100,000 - $150,000",29,33.88,28,ABX,23HM7458-M2,3,College or University Graduate
+None,23HM7551,24.96,11.5,7-Jul-23,14:00:00,"BF, No ABX","$100,000 - $150,000",28,26.8,29,No ABX,23HM7551-M2,2,College or University Graduate
+None,23HM7552,24.96,11.53,8-Jul-23,11:30:00,"BF, No ABX","$100,000 - $150,000",28,26.81,29,No ABX,23HM7552-M2,2,College or University Graduate
+None,23HM7553,24.96,11.6,10-Jul-23,13:00:00,"BF, No ABX","$100,000 - $150,000",28,26.81,29,No ABX,23HM7553-M2,2,College or University Graduate
+None,23HM7557,22.32,0.26,11-Jul-23,15:30:00,Baseline,"$75,000 - $99,999",NA,33.37,33,Baseline,23HM7557-M2,1,Post-College Graduate
+None,23HM7566,32.81,0.7,26-Jul-23,10:20:00,Baseline,"Greater than $150,000",NA,32.74,32,Baseline,23HM7566-M2,1,College or University Graduate
+None,23HM7577,24.96,1.33,9-Aug-23,10:30:00,Baseline,"Greater than $150,000",NA,30.84,66,Baseline,23HM7577-M2,1,College or University Graduate
+None,23HM7580,24.37,4.26,14-Aug-23,10:30:00,Baseline,"$75,000 - $99,999",NA,32.1,55,Baseline,23HM7580-M2,1,Post-College Graduate
+None,23HM7581,20.6,1.26,11-Aug-23,18:55:00,"BF, No ABX","$75,000 - $99,999",32,33.45,33,No ABX,23HM7581-M2,2,Post-College Graduate
+None,23HM7582,20.6,1.33,13-Aug-23,8:30:00,"BF, No ABX","$75,000 - $99,999",32,33.46,33,No ABX,23HM7582-M2,2,Post-College Graduate
+Cephalexin,23HM7583,32.81,1.13,9-Aug-23,8:50:00,ABX Exposed,"Greater than $150,000",33,32.77,32,ABX,23HM7583-M2,2,College or University Graduate
+Cephalexin,23HM7584,32.81,1.2,11-Aug-23,10:00:00,ABX Exposed,"Greater than $150,000",33,32.78,32,ABX,23HM7584-M2,2,College or University Graduate
+None,23HM7585,20.97,3.73,15-Aug-23,7:30:00,Baseline,"$100,000 - $150,000",NA,31.61,52,Baseline,23HM7585-M3,1,Post-College Graduate
+None,23HM7587,27.37,4.73,18-Aug-23,11:35:00,Baseline,"Greater than $150,000",NA,33.46,56,Baseline,23HM7587-M2,1,College or University Graduate
+Cephalexin,23HM7593,20.52,8.46,16-Aug-23,12:30:00,ABX Exposed,"Greater than $150,000",31,30.98,30,ABX,23HM7593-M2,2,Post-College Graduate
+Cephalexin,23HM7594,20.52,8.53,18-Aug-23,9:15:00,ABX Exposed,"Greater than $150,000",31,30.99,30,ABX,23HM7594-M2,2,Post-College Graduate
+Cephalexin,23HM7595,20.52,8.6,20-Aug-23,22:00:00,ABX Exposed,"Greater than $150,000",31,31,30,ABX,23HM7595-M2,2,Post-College Graduate
+None,23HM7599,22.32,4.66,28-Aug-23,7:15:00,Baseline,"Greater than $150,000",NA,34.33,57,Baseline,23HM7599-M2,1,Some College (or Specialization)
+None,23HM7600,22.8,8.5,24-Aug-23,12:05:00,"BF, No ABX","Greater than $150,000",30,35.57,31,No ABX,23HM7600-M2,2,College or University Graduate
+None,23HM7601,22.8,8.56,26-Aug-23,12:00:00,"BF, No ABX","Greater than $150,000",30,35.58,31,No ABX,23HM7601-M2,2,College or University Graduate
+None,23HM7602,22.8,8.63,28-Aug-23,11:50:00,"BF, No ABX","Greater than $150,000",30,35.58,31,No ABX,23HM7602-M2,2,College or University Graduate
+Amoxicillin_clavulanate,23HM7603,19.21,7.83,19-Aug-23,20:00:00,ABX Exposed,"$100,000 - $150,000",37,27.43,36,ABX,23HM7603-M2,2,Post-College Graduate
+Amoxicillin_clavulanate,23HM7604,19.21,7.9,21-Aug-23,11:00:00,ABX Exposed,"$100,000 - $150,000",37,27.44,36,ABX,23HM7604-M2,2,Post-College Graduate
+Amoxicillin_clavulanate,23HM7605,19.21,8.06,26-Aug-23,13:00:00,ABX Exposed,"$100,000 - $150,000",37,27.45,36,ABX,23HM7605-M2,2,Post-College Graduate
+None,23HM7608,34.46,8,24-Aug-23,6:15:00,"BF, No ABX","Greater than $150,000",36,32.13,37,No ABX,23HM7608-M2,2,Post-College Graduate
+None,23HM7609,34.46,8.1,27-Aug-23,7:45:00,"BF, No ABX","Greater than $150,000",36,32.13,37,No ABX,23HM7609-M2,2,Post-College Graduate
+None,23HM7610,34.46,8.2,30-Aug-23,7:36:00,"BF, No ABX","Greater than $150,000",36,32.14,37,No ABX,23HM7610-M2,2,Post-College Graduate
+Nitrofurantoin,23HM7611,24.3,7.6,24-Aug-23,8:00:00,ABX Exposed,"$100,000 - $150,000",35,33.28,34,ABX,23HM7611-M2,2,Post-College Graduate
+Nitrofurantoin,23HM7612,24.3,7.66,26-Aug-23,8:00:00,ABX Exposed,"$100,000 - $150,000",35,33.29,34,ABX,23HM7612-M2,2,Post-College Graduate
+Nitrofurantoin,23HM7613,24.3,7.76,29-Aug-23,14:30:00,ABX Exposed,"$100,000 - $150,000",35,33.3,34,ABX,23HM7613-M2,2,Post-College Graduate
+None,23HM7614,23.41,1.96,7-Sep-23,8:30:00,Baseline,"Greater than $150,000",NA,37.58,47,Baseline,23HM7614-M4,1,Post-College Graduate
+None,23HM7614,23.41,1.96,7-Sep-23,8:30:00,Baseline,"Greater than $150,000",NA,37.58,47,Baseline,23HM7614-M7,1,Post-College Graduate
+None,23HM7615,21.63,7.86,7-Sep-23,5:15:00,"BF, No ABX","Greater than $150,000",34,39.38,35,No ABX,23HM7615-M2,4,Post-College Graduate
+None,23HM7616,21.63,7.93,9-Sep-23,8:15:00,"BF, No ABX","Greater than $150,000",34,39.38,35,No ABX,23HM7616-M2,4,Post-College Graduate
+None,23HM7617,21.63,8.03,12-Sep-23,7:30:00,"BF, No ABX","Greater than $150,000",34,39.39,35,No ABX,23HM7617-M2,4,Post-College Graduate
+None,23HM7619,29.54,2.23,14-Sep-23,12:50:00,Baseline,"Greater than $150,000",NA,43.75,60,Baseline,23HM7619-M3,1,Post-College Graduate
+None,23HM7622,26.08,5.36,28-Sep-23,13:25:00,Baseline,"$100,000 - $150,000",NA,33.59,53,Baseline,23HM7622-M3,1,College or University Graduate
+Azithromycin,23HM7739,22.71,12.96,2-Oct-23,15:53:00,ABX Exposed,"$100,000 - $150,000",39,32.54,38,ABX,23HM7739-M2,2,College or University Graduate
+Azithromycin,23HM7740,22.71,13.03,4-Oct-23,16:00:00,ABX Exposed,"$100,000 - $150,000",39,32.54,38,ABX,23HM7740-M2,2,College or University Graduate
+None,23HM7741,23.51,13.5,6-Oct-23,7:50:00,"BF, No ABX","$100,000 - $150,000",38,35.37,39,No ABX,23HM7741-M2,2,College or University Graduate
+None,23HM7742,23.51,13.56,8-Oct-23,9:30:00,"BF, No ABX","$100,000 - $150,000",38,35.38,39,No ABX,23HM7742-M2,2,College or University Graduate
+None,23HM7744,32.4,2.7,16-Oct-23,16:12:00,Baseline,"Greater than $150,000",NA,34.23,67,Baseline,23HM7744-M2,1,College or University Graduate
+None,23HM7745,26.89,1.96,18-Oct-23,9:10:00,Baseline,"Greater than $150,000",NA,33.01,50,Baseline,23HM7745-M3,1,Some College (or Specialization)
+None,23HM7746,26.54,6.93,18-Oct-23,9:00:00,Baseline,"Greater than $150,000",NA,37.03,40,Baseline,23HM7746-M2,1,Post-College Graduate
+None,23HM7749,23.57,7.1,19-Oct-23,13:52:00,"BF, No ABX","Greater than $150,000",40,44.17,41,No ABX,23HM7749-M2,2,Post-College Graduate
+None,23HM7750,23.57,7.16,21-Oct-23,14:03:00,"BF, No ABX","Greater than $150,000",40,44.17,41,No ABX,23HM7750-M2,2,Post-College Graduate
+None,23HM7751,23.57,7.23,23-Oct-23,8:00:00,"BF, No ABX","Greater than $150,000",40,44.18,41,No ABX,23HM7751-M2,2,Post-College Graduate
+Amoxicillin,23HM7752,26.54,7,20-Oct-23,20:23:00,ABX Exposed,"Greater than $150,000",41,37.04,40,ABX,23HM7752-M2,2,Post-College Graduate
+Amoxicillin,23HM7753,26.54,7.03,21-Oct-23,14:38:00,ABX Exposed,"Greater than $150,000",41,37.04,40,ABX,23HM7753-M2,2,Post-College Graduate
+Amoxicillin,23HM7754,26.54,7.1,23-Oct-23,20:45:00,ABX Exposed,"Greater than $150,000",41,37.05,40,ABX,23HM7754-M2,2,Post-College Graduate
+None,23HM7761,20.25,2.63,8-Nov-23,9:30:00,Baseline,"Greater than $150,000",NA,36.73,51,Baseline,23HM7761-M2,1,College or University Graduate
+None,23HM7763,27.46,0.46,16-Nov-23,11:00:00,Baseline,"Greater than $150,000",NA,37.35,48,Baseline,23HM7763-M2,1,College or University Graduate
+Amoxicillin,23HM7766,20.79,12.23,17-Nov-23,23:00:00,ABX Exposed,"Greater than $150,000",43,36.09,42,ABX,23HM7766-M2,3,Post-College Graduate
+Amoxicillin,23HM7767,20.79,12.33,20-Nov-23,23:30:00,ABX Exposed,"Greater than $150,000",43,36.1,42,ABX,23HM7767-M2,3,Post-College Graduate
+Amoxicillin,23HM7768,20.79,12.4,22-Nov-23,22:00:00,ABX Exposed,"Greater than $150,000",43,36.1,42,ABX,23HM7768-M2,3,Post-College Graduate
+None,23HM7772,23,2.03,29-Nov-23,12:49:00,Baseline,"Greater than $150,000",NA,34.61,49,Baseline,23HM7772-M2,1,Post-College Graduate
+None,23HM7774,38.74,4.96,5-Dec-23,11:00:00,Baseline,"Greater than $150,000",NA,36.7,46,Baseline,23HM7774-M2,1,College or University Graduate
+Amoxicillin,23HM7775,38.74,5.03,7-Dec-23,16:00:00,ABX Exposed,"Greater than $150,000",47,36.71,46,ABX,23HM7775-M2,2,College or University Graduate
+Amoxicillin,23HM7776,38.74,5.13,10-Dec-23,8:00:00,ABX Exposed,"Greater than $150,000",47,36.72,46,ABX,23HM7776-M2,2,College or University Graduate
+None,23HM7778,24.22,12.4,1-Dec-23,9:55:00,"BF, No ABX","$50,000 - $74,999",42,36.89,43,No ABX,23HM7778-M2,3,Post-College Graduate
+None,23HM7779,24.22,12.5,4-Dec-23,21:38:00,"BF, No ABX","$50,000 - $74,999",42,36.9,43,No ABX,23HM7779-M2,3,Post-College Graduate
+None,23HM7780,24.22,12.56,6-Dec-23,22:45:00,"BF, No ABX","$50,000 - $74,999",42,36.91,43,No ABX,23HM7780-M2,3,Post-College Graduate
+Amoxicillin,23HM7781,32.61,12.43,30-Nov-23,18:00:00,ABX Exposed,"Greater than $150,000",45,35.86,44,ABX,23HM7781-M2,3,Post-College Graduate
+Amoxicillin,23HM7782,32.61,12.53,3-Dec-23,9:00:00,ABX Exposed,"Greater than $150,000",45,35.87,44,ABX,23HM7782-M2,3,Post-College Graduate
+Amoxicillin,23HM7783,32.61,12.66,7-Dec-23,9:00:00,ABX Exposed,"Greater than $150,000",45,35.88,44,ABX,23HM7783-M2,3,Post-College Graduate
+None,23HM7784,19.85,12.36,3-Dec-23,10:00:00,"BF, No ABX","Greater than $150,000",44,38.6,45,No ABX,23HM7784-M2,2,Post-College Graduate
+None,23HM7785,19.85,12.5,7-Dec-23,18:00:00,"BF, No ABX","Greater than $150,000",44,38.61,45,No ABX,23HM7785-M2,2,Post-College Graduate
+None,23HM7786,19.85,12.63,11-Dec-23,9:30:00,"BF, No ABX","Greater than $150,000",44,38.63,45,No ABX,23HM7786-M2,2,Post-College Graduate
+None,23HM7787,22.96,4.9,5-Dec-23,13:00:00,"BF, No ABX","Greater than $150,000",46,37.83,47,No ABX,23HM7787-M2,2,Post-College Graduate
+None,23HM7788,22.96,5.13,12-Dec-23,7:00:00,"BF, No ABX","Greater than $150,000",46,37.85,47,No ABX,23HM7788-M2,2,Post-College Graduate
+Cephalexin,23HM7799,27.46,1.66,22-Dec-23,11:00:00,ABX Exposed,"Greater than $150,000",49,37.45,48,ABX,23HM7799-M2,2,College or University Graduate
+Cephalexin,23HM7800,27.46,1.76,25-Dec-23,12:00:00,ABX Exposed,"Greater than $150,000",49,37.46,48,ABX,23HM7800-M2,2,College or University Graduate
+None,23HM7887,23.17,2.96,27-Dec-23,16:01:00,"BF, No ABX","Greater than $150,000",48,34.69,49,No ABX,23HM7887-M2,2,Post-College Graduate
+None,23HM7888,23.17,3.06,30-Dec-23,18:30:00,"BF, No ABX","Greater than $150,000",48,34.7,49,No ABX,23HM7888-M2,2,Post-College Graduate
+None,23HM7889,24.8,4.53,8-Jan-24,8:58:00,Baseline,"Greater than $150,000",NA,35.35,58,Baseline,23HM7889-M2,1,Post-College Graduate
+None,23HM7890,25.6,2.7,10-Jan-24,13:35:00,Baseline,"$100,000 - $150,000",NA,38.15,70,Baseline,23HM7890-M2,1,College or University Graduate
+None,23HM7891,33.09,5.4,11-Jan-24,6:30:00,Baseline,"$100,000 - $150,000",NA,39.14,68,Baseline,23HM7891-M2,2,Post-College Graduate
+Amoxicillin,23HM7893,26.52,4.53,5-Jan-24,23:30:00,ABX Exposed,"Greater than $150,000",51,33.23,50,ABX,23HM7893-M2,3,Some College (or Specialization)
+Amoxicillin,23HM7894,26.52,4.73,11-Jan-24,19:30:00,ABX Exposed,"Greater than $150,000",51,33.25,50,ABX,23HM7894-M3,3,Some College (or Specialization)
+None,23HM7898,24.41,6.86,18-Jan-24,8:15:00,Baseline,"Greater than $150,000",NA,36.68,65,Baseline,23HM7898-M2,1,College or University Graduate
+None,23HM7905,20.25,5,19-Jan-24,10:00:00,"BF, No ABX","Greater than $150,000",50,36.92,51,No ABX,23HM7905-M3,2,College or University Graduate
+None,23HM7906,20.25,5.16,24-Jan-24,12:30:00,"BF, No ABX","Greater than $150,000",50,36.94,51,No ABX,23HM7906-M2,2,College or University Graduate
+Azithromycin,23HM7910,18.46,9.03,24-Jan-24,10:00:00,ABX Exposed,"$100,000 - $150,000",53,32.05,52,ABX,23HM7910-M2,3,Post-College Graduate
+Azithromycin,24HM7971,18.46,9.13,27-Jan-24,8:00:00,ABX Exposed,"$100,000 - $150,000",53,32.06,52,ABX,24HM7971-M2,3,Post-College Graduate
+None,24HM7972,26.96,3.96,29-Jan-24,16:05:00,Baseline,"Greater than $150,000",NA,32.43,72,Baseline,24HM7972-M2,1,Post-College Graduate
+None,24HM7974,23.24,5.36,30-Jan-24,8:30:00,Baseline,"$100,000 - $150,000",NA,32.74,59,Baseline,24HM7974-M2,1,Post-College Graduate
+None,24HM7985,48.55,3.8,14-Feb-24,9:00:00,Baseline,"$100,000 - $150,000",NA,34.38,69,Baseline,24HM7985-M2,1,College or University Graduate
+None,24HM7986,22.96,2.96,13-Feb-24,15:15:00,Baseline,"Greater than $150,000",NA,30.22,62,Baseline,24HM7986-M2,1,Post-College Graduate
+None,24HM7988,23.81,9.76,10-Feb-24,19:20:00,"BF, No ABX","$100,000 - $150,000",52,33.96,53,No ABX,24HM7988-M3,2,College or University Graduate
+None,24HM7989,23.81,9.9,14-Feb-24,9:00:00,"BF, No ABX","$100,000 - $150,000",52,33.97,53,No ABX,24HM7989-M2,2,College or University Graduate
+Amoxicillin,24HM7992,23.03,11.26,10-Feb-24,6:30:00,ABX Exposed,"Greater than $150,000",55,37.89,54,ABX,24HM7992-M2,2,Post-College Graduate
+Amoxicillin,24HM7993,23.03,11.33,12-Feb-24,6:30:00,ABX Exposed,"Greater than $150,000",55,37.9,54,ABX,24HM7993-M2,2,Post-College Graduate
+Amoxicillin,24HM7994,23.03,11.43,15-Feb-24,6:00:00,ABX Exposed,"Greater than $150,000",55,37.91,54,ABX,24HM7994-M2,2,Post-College Graduate
+None,24HM7996,30.67,1,20-Feb-24,11:12:00,Baseline,"$100,000 - $150,000",NA,31.6,80,Baseline,24HM7996-M2,1,Post-College Graduate
+None,24HM7998,24.37,10.26,14-Feb-24,12:00:00,"BF, No ABX","$75,000 - $99,999",54,32.6,55,No ABX,24HM7998-M3,2,Post-College Graduate
+None,24HM7999,24.37,10.36,17-Feb-24,17:00:00,"BF, No ABX","$75,000 - $99,999",54,32.6,55,No ABX,24HM7999-M2,2,Post-College Graduate
+None,24HM8161,24.37,10.46,20-Feb-24,20:00:00,"BF, No ABX","$75,000 - $99,999",54,32.61,55,No ABX,24HM8161-M2,2,Post-College Graduate
+None,24HM8163,22.32,10.3,17-Feb-24,7:20:00,"BF, No ABX","Greater than $150,000",56,34.8,57,No ABX,24HM8163-M2,2,Some College (or Specialization)
+None,24HM8164,22.32,10.36,19-Feb-24,7:58:00,"BF, No ABX","Greater than $150,000",56,34.8,57,No ABX,24HM8164-M2,2,Some College (or Specialization)
+None,24HM8165,22.32,10.43,21-Feb-24,7:47:00,"BF, No ABX","Greater than $150,000",56,34.81,57,No ABX,24HM8165-M2,2,Some College (or Specialization)
+Sulfamethoxazole_trimethoprim,24HM8166,24.33,10.66,16-Feb-24,21:00:00,ABX Exposed,"Greater than $150,000",57,33.95,56,ABX,24HM8166-M2,2,College or University Graduate
+Sulfamethoxazole_trimethoprim,24HM8167,24.33,10.73,18-Feb-24,5:30:00,ABX Exposed,"Greater than $150,000",57,33.96,56,ABX,24HM8167-M2,2,College or University Graduate
+Sulfamethoxazole_trimethoprim,24HM8168,24.33,10.8,20-Feb-24,5:46:00,ABX Exposed,"Greater than $150,000",57,33.96,56,ABX,24HM8168-M4,2,College or University Graduate
+Amoxicillin_clavulanate,24HM8172,25.68,6,22-Feb-24,6:21:00,ABX Exposed,"Greater than $150,000",59,35.47,58,ABX,24HM8172-M2,2,Post-College Graduate
+Amoxicillin_clavulanate,24HM8173,25.68,6.1,25-Feb-24,7:02:00,ABX Exposed,"Greater than $150,000",59,35.48,58,ABX,24HM8173-M2,2,Post-College Graduate
+None,24HM8179,22.86,6.16,24-Feb-24,10:00:00,"BF, No ABX","$100,000 - $150,000",58,32.8,59,No ABX,24HM8179-M2,2,Post-College Graduate
+None,24HM8180,22.86,6.3,28-Feb-24,16:30:00,"BF, No ABX","$100,000 - $150,000",58,32.81,59,No ABX,24HM8180-M2,2,Post-College Graduate
+None,24HM8181,32.01,3.83,4-Mar-24,1:25:00,Baseline,"$100,000 - $150,000",NA,29.12,61,Baseline,24HM8181-M2,1,Post-College Graduate
+None,24HM8190,28.5,1.83,11-Mar-24,7:20:00,Baseline,"Greater than $150,000",NA,42.53,76,Baseline,24HM8190-M2,1,Post-College Graduate
+None,24HM8198,23.81,3.23,14-Mar-24,8:15:00,Baseline,"$100,000 - $150,000",NA,30.78,77,Baseline,24HM8198-M2,1,Post-College Graduate
+None,24HM8200,24.8,4.46,15-Mar-24,13:37:00,Baseline,"Greater than $150,000",NA,35.06,64,Baseline,24HM8200-M2,1,Post-College Graduate
+None,24HM8201,29.54,8.2,13-Mar-24,20:00:00,"BF, No ABX","Greater than $150,000",47,44.25,60,No ABX,24HM8201-M2,2,Post-College Graduate
+None,24HM8202,29.54,8.3,16-Mar-24,9:00:00,"BF, No ABX","Greater than $150,000",47,44.25,60,No ABX,24HM8202-M2,2,Post-College Graduate
+None,24HM8203,29.54,8.36,18-Mar-24,12:00:00,"BF, No ABX","Greater than $150,000",47,44.26,60,No ABX,24HM8203-M2,2,Post-College Graduate
+Amoxicillin_clavulanate,24HM8204,22.96,8.13,12-Mar-24,16:45:00,ABX Exposed,"Greater than $150,000",60,38.1,47,ABX,24HM8204-M2,3,Post-College Graduate
+Amoxicillin_clavulanate,24HM8205,22.96,8.2,14-Mar-24,6:00:00,ABX Exposed,"Greater than $150,000",60,38.1,47,ABX,24HM8205-M2,3,Post-College Graduate
+Amoxicillin_clavulanate,24HM8206,22.96,8.26,16-Mar-24,6:10:00,ABX Exposed,"Greater than $150,000",60,38.11,47,ABX,24HM8206-M2,3,Post-College Graduate
+Nitrofurantoin,24HM8207,32.01,4.1,12-Mar-24,23:15:00,ABX Exposed,"$100,000 - $150,000",62,29.15,61,ABX,24HM8207-M2,2,Post-College Graduate
+Nitrofurantoin,24HM8208,32.01,4.2,15-Mar-24,14:15:00,ABX Exposed,"$100,000 - $150,000",62,29.15,61,ABX,24HM8208-M2,2,Post-College Graduate
+None,24HM8211,31.32,5.8,21-Mar-24,6:30:00,Baseline,"Greater than $150,000",NA,31.77,71,Baseline,24HM8211-M3,1,College or University Graduate
+None,24HM8213,22.81,4.13,18-Mar-24,8:45:00,"BF, No ABX","Greater than $150,000",61,30.32,62,No ABX,24HM8213-M2,2,Post-College Graduate
+None,24HM8214,22.81,4.23,21-Mar-24,8:55:00,"BF, No ABX","Greater than $150,000",61,30.33,62,No ABX,24HM8214-M2,2,Post-College Graduate
+None,24HM8217,26.15,3.76,28-Mar-24,8:57:00,Baseline,"Greater than $150,000",NA,37.28,78,Baseline,24HM8217-M2,1,Post-College Graduate
+None,24HM8220,24.96,4.96,31-Mar-24,22:10:00,Baseline,"Greater than $150,000",NA,42.93,63,Baseline,24HM8220-M2,1,College or University Graduate
+None,24HM8224,30.27,5.63,1-Apr-24,19:00:00,Baseline,"$75,000 - $99,999",NA,40.26,73,Baseline,24HM8224-M2,1,College or University Graduate
+None,24HM8237,29.52,5.66,8-Apr-24,16:00:00,Baseline,"$25,000 - $49,999",NA,36.01,74,Baseline,24HM8237-M2,1,Post-College Graduate
+Penicillin,24HM8243,24.96,5.13,6-Apr-24,7:30:00,ABX Exposed,"Greater than $150,000",64,42.94,63,ABX,24HM8243-M2,3,College or University Graduate
+Penicillin,24HM8244,24.96,5.23,9-Apr-24,17:30:00,ABX Exposed,"Greater than $150,000",64,42.95,63,ABX,24HM8244-M2,3,College or University Graduate
+Penicillin,24HM8245,24.96,5.36,13-Apr-24,12:00:00,ABX Exposed,"Greater than $150,000",64,42.96,63,ABX,24HM8245-M3,3,College or University Graduate
+Amoxicillin,24HM8246,23.99,9.66,12-Apr-24,18:30:00,ABX Exposed,"Greater than $150,000",66,36.91,65,ABX,24HM8246-M2,2,College or University Graduate
+None,24HM8247,24.8,5.16,6-Apr-24,21:05:00,"BF, No ABX","Greater than $150,000",63,35.11,64,No ABX,24HM8247-M2,3,Post-College Graduate
+None,24HM8248,24.8,5.3,10-Apr-24,22:02:00,"BF, No ABX","Greater than $150,000",63,35.13,64,No ABX,24HM8248-M2,3,Post-College Graduate
+None,24HM8249,24.8,5.4,13-Apr-24,22:10:00,"BF, No ABX","Greater than $150,000",63,35.13,64,No ABX,24HM8249-M2,3,Post-College Graduate
+Amoxicillin,24HM8253,23.99,9.83,17-Apr-24,13:00:00,ABX Exposed,"Greater than $150,000",66,36.93,65,ABX,24HM8253-M2,2,College or University Graduate
+Amoxicillin,24HM8258,23.99,9.93,20-Apr-24,22:22:00,ABX Exposed,"Greater than $150,000",66,36.94,65,ABX,24HM8258-M2,2,College or University Graduate
+None,24HM8267,34.75,3.3,24-Apr-24,14:50:00,Baseline,"$75,000 - $99,999",NA,35.05,75,Baseline,24HM8267-M3,1,College or University Graduate
+None,24HM8275,24.96,9.63,18-Apr-24,9:30:00,"BF, No ABX","Greater than $150,000",65,31.53,66,No ABX,24HM8275-M2,2,College or University Graduate
+None,24HM8276,24.96,9.7,20-Apr-24,8:30:00,"BF, No ABX","Greater than $150,000",65,31.54,66,No ABX,24HM8276-M2,2,College or University Graduate
+None,24HM8277,24.96,9.8,23-Apr-24,13:20:00,"BF, No ABX","Greater than $150,000",65,31.55,66,No ABX,24HM8277-M2,2,College or University Graduate
+None,24HM8291,34.7,9.06,1-May-24,20:54:00,"BF, No ABX","$100,000 - $150,000",67,39.44,68,No ABX,24HM8291-M2,3,Post-College Graduate
+None,24HM8292,34.7,9.13,3-May-24,14:05:00,"BF, No ABX","$100,000 - $150,000",67,39.45,68,No ABX,24HM8292-M2,3,Post-College Graduate
+Nitrofurantoin,24HM8296,33.18,9.16,30-Apr-24,23:18:00,ABX Exposed,"Greater than $150,000",68,34.77,67,ABX,24HM8296-M2,3,College or University Graduate
+Nitrofurantoin,24HM8297,33.18,9.23,2-May-24,8:30:00,ABX Exposed,"Greater than $150,000",68,34.78,67,ABX,24HM8297-M2,3,College or University Graduate
+Amoxicillin,24HM8303,49.33,6.43,3-May-24,20:00:00,ABX Exposed,"$100,000 - $150,000",70,34.6,69,ABX,24HM8303-M2,2,College or University Graduate
+Amoxicillin,24HM8304,49.33,6.5,5-May-24,20:20:00,ABX Exposed,"$100,000 - $150,000",70,34.6,69,ABX,24HM8304-M2,2,College or University Graduate
+Amoxicillin,24HM8305,49.33,6.6,8-May-24,20:30:00,ABX Exposed,"$100,000 - $150,000",70,34.61,69,ABX,24HM8305-M2,2,College or University Graduate
+None,24HM8306,25.6,6.56,6-May-24,20:15:00,"BF, No ABX","$100,000 - $150,000",69,38.48,70,No ABX,24HM8306-M2,2,College or University Graduate
+None,24HM8307,25.6,6.63,8-May-24,18:59:00,"BF, No ABX","$100,000 - $150,000",69,38.48,70,No ABX,24HM8307-M2,2,College or University Graduate
+None,24HM8308,25.6,6.66,9-May-24,19:13:00,"BF, No ABX","$100,000 - $150,000",69,38.48,70,No ABX,24HM8308-M2,2,College or University Graduate
+None,24HM8311,30.04,6.76,11-May-24,23:45:00,"BF, No ABX","$25,000 - $49,999",73,36.1,74,No ABX,24HM8311-M2,2,Post-College Graduate
+None,24HM8312,30.04,6.83,13-May-24,13:00:00,"BF, No ABX","$25,000 - $49,999",73,36.11,74,No ABX,24HM8312-M2,2,Post-College Graduate
+Amoxicillin,24HM8313,33.2,6.9,9-May-24,18:00:00,ABX Exposed,"$75,000 - $99,999",74,40.36,73,ABX,24HM8313-M2,2,College or University Graduate
+Amoxicillin,24HM8314,33.2,7.03,13-May-24,13:00:00,ABX Exposed,"$75,000 - $99,999",74,40.37,73,ABX,24HM8314-M2,2,College or University Graduate
+Clindamycin,24HM8315,33.36,7.23,4-May-24,14:30:00,ABX Exposed,"Greater than $150,000",72,31.89,71,ABX,24HM8315-M2,2,College or University Graduate
+Clindamycin,24HM8316,33.36,7.43,10-May-24,14:30:00,ABX Exposed,"Greater than $150,000",72,31.91,71,ABX,24HM8316-M2,2,College or University Graduate
+None,24HM8334,27.13,7.2,6-May-24,14:30:00,"BF, No ABX","Greater than $150,000",71,32.7,72,No ABX,24HM8334-M2,2,Post-College Graduate
+None,24HM8335,27.13,7.4,12-May-24,20:20:00,"BF, No ABX","Greater than $150,000",71,32.71,72,No ABX,24HM8335-M2,2,Post-College Graduate
+None,24HM8336,27.13,7.63,19-May-24,12:45:00,"BF, No ABX","Greater than $150,000",71,32.73,72,No ABX,24HM8336-M2,2,Post-College Graduate
+Cephalexin,24HM8339,34.75,4.3,24-May-24,10:00:00,ABX Exposed,"$75,000 - $99,999",76,35.14,75,ABX,24HM8339-M2,2,College or University Graduate
+Cephalexin,24HM8340,34.75,4.43,28-May-24,15:00:00,ABX Exposed,"$75,000 - $99,999",76,35.15,75,ABX,24HM8340-M2,2,College or University Graduate
+Cephalexin,24HM8341,34.75,4.6,3-Jun-24,10:00:00,ABX Exposed,"$75,000 - $99,999",76,35.16,75,ABX,24HM8341-M2,2,College or University Graduate
+None,24HM8346,29.24,4.43,29-May-24,19:30:00,"BF, No ABX","Greater than $150,000",75,42.75,76,No ABX,24HM8346-M2,2,Post-College Graduate
+None,24HM8347,29.24,4.53,2-Jun-24,9:00:00,"BF, No ABX","Greater than $150,000",75,42.76,76,No ABX,24HM8347-M2,2,Post-College Graduate
+None,24HM8348,29.24,4.66,6-Jun-24,19:45:00,"BF, No ABX","Greater than $150,000",75,42.77,76,No ABX,24HM8348-M2,2,Post-College Graduate
+Amoxicillin,24HM8349,25.06,5.9,4-Jun-24,16:15:00,ABX Exposed,"$100,000 - $150,000",78,31,77,ABX,24HM8349-M2,2,Post-College Graduate
+Amoxicillin,24HM8350,25.06,6,7-Jun-24,6:15:00,ABX Exposed,"$100,000 - $150,000",78,31.01,77,ABX,24HM8350-M2,2,Post-College Graduate
+Amoxicillin,24HM8351,25.06,6.1,10-Jun-24,11:30:00,ABX Exposed,"$100,000 - $150,000",78,31.02,77,ABX,24HM8351-M2,2,Post-College Graduate
+None,24HM8352,25.6,6.03,6-Jun-24,21:45:00,"BF, No ABX","Greater than $150,000",77,37.46,78,No ABX,24HM8352-M2,2,Post-College Graduate
+None,24HM8353,25.6,6.1,8-Jun-24,21:30:00,"BF, No ABX","Greater than $150,000",77,37.47,78,No ABX,24HM8353-M2,2,Post-College Graduate
+None,24HM8354,25.6,6.2,11-Jun-24,21:00:00,"BF, No ABX","Greater than $150,000",77,37.48,78,No ABX,24HM8354-M2,2,Post-College Graduate
