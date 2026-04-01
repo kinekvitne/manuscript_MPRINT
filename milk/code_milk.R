@@ -1,5 +1,5 @@
 # set wd
-setwd("/Users/kinekvitne/Library/CloudStorage/OneDrive-UniversityofCalifornia,SanDiegoHealth/POSTDOC/UCSD/PROJECTS/MPRINT/Data_analysis/manuscript_MPRINT/milk")
+setwd("")
 
 library(tidyverse)
 library(mixOmics)
